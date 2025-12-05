@@ -1,0 +1,365 @@
+2025-04-29 12:01:38,609 - INFO - Created directory: data\urls
+2025-04-29 12:01:38,609 - ERROR - Crawl failed: module 'simple_image_download' has no attribute 'simple_image_download'
+2025-04-30 09:53:31,517 - INFO - Created directory: data\urls
+2025-04-30 09:54:19,770 - ERROR - Crawl failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-04-30 09:57:27,779 - INFO - Created directory: data\urls
+2025-04-30 09:57:49,349 - ERROR - Crawl failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-04-30 10:32:38,064 - INFO - Created directory: data\urls
+2025-04-30 10:33:03,456 - INFO - Downloaded 50 images for 'Chair'
+2025-04-30 10:52:39,952 - INFO - Created directory: data\urls
+2025-04-30 10:52:48,347 - ERROR - Crawl failed: [WinError 183] Cannot create a file when that file already exists: 'simple_images\\Chair\\Chair_224.jpeg' -> 'data\\urls\\Chair_224.jpeg'
+2025-04-30 10:57:31,693 - INFO - Created directory: data\urls
+2025-04-30 10:57:37,421 - ERROR - Crawl failed: [WinError 183] Cannot create a file when that file already exists: 'simple_images\\Chair\\Chair_292.jpeg' -> 'data\\urls\\Chair_292.jpeg'
+2025-04-30 11:09:55,375 - INFO - Created directory: data\urls
+2025-04-30 11:10:01,896 - ERROR - Crawl failed: [WinError 183] Cannot create a file when that file already exists: 'simple_images\\Chair\\Chair_224.jpeg' -> 'data\\urls\\Chair_224.jpeg'
+2025-04-30 11:20:01,175 - INFO - Ensured output directory: data\urls
+2025-04-30 11:20:01,175 - ERROR - Crawl failed: 'Downloader' object has no attribute 'urls'
+2025-05-01 08:54:40,135 - INFO - Ensured output directory: data\urls
+2025-05-01 08:54:40,136 - ERROR - Crawl failed: 'Downloader' object has no attribute 'urls'
+2025-05-01 08:57:46,383 - INFO - Ensured output directory: data\urls
+2025-05-01 08:57:46,383 - ERROR - Crawl failed: 'Downloader' object has no attribute 'urls'
+2025-05-01 09:18:25,854 - INFO - Ensured output directory: data\urls
+2025-05-01 09:18:25,855 - ERROR - Crawl failed: 'Downloader' object has no attribute 'urls'
+2025-05-01 09:19:55,803 - INFO - Ensured output directory: data\urls
+2025-05-01 09:20:01,714 - ERROR - Crawl failed: 'NoneType' object is not iterable
+2025-05-01 09:26:23,075 - INFO - Ensured output directory: data\urls
+2025-05-01 09:26:28,296 - INFO - Downloaded and moved 20 images to data\urls
+2025-05-01 09:32:38,116 - INFO - Ensured output directory: data\urls
+2025-05-01 09:32:44,682 - INFO - Downloaded and moved 20 images to data\urls
+2025-05-01 09:39:35,036 - INFO - Ensured output directory: data\urls
+2025-05-01 09:39:40,490 - INFO - Downloaded and moved 20 images to data\urls
+2025-05-01 09:47:31,570 - INFO - [INIT] Ensured output directory: data\urls
+2025-05-01 09:47:37,274 - INFO - [SUCCESS] Moved 10 images for 'Chair' to data\urls
+2025-05-01 10:21:05,705 - INFO - Created directory: data\urls
+2025-05-01 10:21:05,705 - INFO - Starting image crawl for 'Chair' with 10 images...
+2025-05-01 10:21:05,705 - INFO - start crawling...
+2025-05-01 10:21:05,705 - INFO - starting 1 feeder threads...
+2025-05-01 10:21:05,706 - INFO - thread feeder-001 exit
+2025-05-01 10:21:05,706 - INFO - starting 1 parser threads...
+2025-05-01 10:21:05,706 - INFO - starting 1 downloader threads...
+2025-05-01 10:21:06,401 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0
+2025-05-01 10:21:06,661 - INFO - image #1	https://static.vecteezy.com/system/resources/previews/025/506/490/original/comfortable-office-chair-flat-line-color-isolated-object-furniture-for-decor-room-editable-clip-art-image-on-white-background-simple-outline-cartoon-spot-illustration-for-web-design-vector.jpg
+2025-05-01 10:21:06,971 - INFO - image #2	https://clipart-library.com/2023/wooden-chair_642458-769.jpg
+2025-05-01 10:21:07,074 - INFO - image #3	https://m.media-amazon.com/images/I/71yeaWBMicL._SL1500_.jpg
+2025-05-01 10:21:07,101 - INFO - image #4	https://m.media-amazon.com/images/I/71-rBfX1+gL._SL1500_.jpg
+2025-05-01 10:21:07,581 - INFO - image #5	https://images.woodenstreet.de/image/data/lounge-chairs/crisper-lounge-chair/updated/Beige Pomme/1.jpg
+2025-05-01 10:21:08,055 - ERROR - Response status code 406, file https://housing.com/news/wp-content/uploads/2022/12/Types-of-chair-FEATURE-compressed.jpg
+2025-05-01 10:21:08,921 - INFO - image #6	https://cdn.rainforestitaly.com/webadmin/images/rfch05-1.jpg
+2025-05-01 10:21:08,981 - INFO - image #7	https://m.media-amazon.com/images/I/71q32o2in-L.jpg
+2025-05-01 10:21:09,024 - INFO - image #8	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-01 10:21:09,044 - INFO - image #9	https://m.media-amazon.com/images/I/61i6JpUL1+L.jpg
+2025-05-01 10:21:10,695 - INFO - image #10	https://www.nismaayadecor.in/cdn/shop/files/ernest-solid-teak-wood-rattan-chair.jpg
+2025-05-01 10:21:10,751 - INFO - downloaded images reach max num, thread downloader-001 is ready to exit
+2025-05-01 10:21:10,751 - INFO - thread downloader-001 exit
+2025-05-01 10:21:11,058 - INFO - downloaded image reached max num, thread parser-001 is ready to exit
+2025-05-01 10:21:11,058 - INFO - thread parser-001 exit
+2025-05-01 10:21:11,709 - INFO - Crawling task done!
+2025-05-01 10:48:09,914 - INFO - Created directory: data\raw
+2025-05-01 10:48:09,914 - INFO - Starting image crawl for 'Chair' with 10 images...
+2025-05-01 10:48:09,914 - INFO - start crawling...
+2025-05-01 10:48:09,914 - INFO - starting 1 feeder threads...
+2025-05-01 10:48:09,915 - INFO - thread feeder-001 exit
+2025-05-01 10:48:09,915 - INFO - starting 1 parser threads...
+2025-05-01 10:48:09,915 - INFO - starting 1 downloader threads...
+2025-05-01 10:48:10,641 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0
+2025-05-01 10:48:10,894 - INFO - image #1	https://static.vecteezy.com/system/resources/previews/025/506/490/original/comfortable-office-chair-flat-line-color-isolated-object-furniture-for-decor-room-editable-clip-art-image-on-white-background-simple-outline-cartoon-spot-illustration-for-web-design-vector.jpg
+2025-05-01 10:48:11,161 - INFO - image #2	https://m.media-amazon.com/images/I/71yeaWBMicL._SL1500_.jpg
+2025-05-01 10:48:11,444 - INFO - image #3	https://clipart-library.com/2023/wooden-chair_642458-769.jpg
+2025-05-01 10:48:11,564 - INFO - image #4	https://m.media-amazon.com/images/I/71-rBfX1+gL._SL1500_.jpg
+2025-05-01 10:48:12,081 - INFO - image #5	https://images.woodenstreet.de/image/data/lounge-chairs/crisper-lounge-chair/updated/Beige Pomme/1.jpg
+2025-05-01 10:48:12,591 - ERROR - Response status code 406, file https://housing.com/news/wp-content/uploads/2022/12/Types-of-chair-FEATURE-compressed.jpg
+2025-05-01 10:48:14,210 - INFO - image #6	https://cdn.rainforestitaly.com/webadmin/images/rfch05-1.jpg
+2025-05-01 10:48:14,284 - INFO - image #7	https://m.media-amazon.com/images/I/71q32o2in-L.jpg
+2025-05-01 10:48:14,361 - INFO - image #8	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-01 10:48:14,424 - INFO - image #9	https://m.media-amazon.com/images/I/61i6JpUL1+L.jpg
+2025-05-01 10:48:14,591 - INFO - image #10	https://www.nismaayadecor.in/cdn/shop/files/ernest-solid-teak-wood-rattan-chair.jpg
+2025-05-01 10:48:14,654 - INFO - downloaded images reach max num, thread downloader-001 is ready to exit
+2025-05-01 10:48:14,654 - INFO - thread downloader-001 exit
+2025-05-01 10:48:14,918 - INFO - Crawling task done!
+2025-05-01 10:48:15,609 - INFO - downloaded image reached max num, thread parser-001 is ready to exit
+2025-05-01 10:48:15,609 - INFO - thread parser-001 exit
+2025-05-01 11:04:14,837 - INFO - Created directory: data\raw
+2025-05-01 11:04:14,837 - INFO - Starting image crawl for 'Chair' with 10 images...
+2025-05-01 11:04:14,837 - INFO - start crawling...
+2025-05-01 11:04:14,838 - INFO - starting 1 feeder threads...
+2025-05-01 11:04:14,838 - INFO - thread feeder-001 exit
+2025-05-01 11:04:14,838 - INFO - starting 1 parser threads...
+2025-05-01 11:04:14,838 - INFO - starting 1 downloader threads...
+2025-05-01 11:04:15,210 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0
+2025-05-01 11:04:15,225 - INFO - skip downloading file 000001.jpg
+2025-05-01 11:04:15,225 - INFO - skip downloading file 000002.jpg
+2025-05-01 11:04:15,226 - INFO - skip downloading file 000003.jpg
+2025-05-01 11:04:15,226 - INFO - skip downloading file 000004.jpg
+2025-05-01 11:04:15,226 - INFO - skip downloading file 000005.jpg
+2025-05-01 11:04:15,226 - INFO - skip downloading file 000006.jpg
+2025-05-01 11:04:15,226 - INFO - skip downloading file 000007.jpg
+2025-05-01 11:04:15,227 - INFO - skip downloading file 000008.jpg
+2025-05-01 11:04:15,227 - INFO - skip downloading file 000009.jpg
+2025-05-01 11:04:15,227 - INFO - skip downloading file 000010.jpg
+2025-05-01 11:04:15,380 - INFO - downloaded images reach max num, thread downloader-001 is ready to exit
+2025-05-01 11:04:15,380 - INFO - thread downloader-001 exit
+2025-05-01 11:04:15,839 - INFO - Crawling task done!
+2025-05-01 11:04:16,227 - INFO - downloaded image reached max num, thread parser-001 is ready to exit
+2025-05-01 11:04:16,227 - INFO - thread parser-001 exit
+2025-05-01 11:05:04,555 - INFO - Created directory: data\raw
+2025-05-01 11:05:04,555 - INFO - Starting image crawl for 'Chair' with 20 images...
+2025-05-01 11:05:04,556 - INFO - start crawling...
+2025-05-01 11:05:04,556 - INFO - starting 1 feeder threads...
+2025-05-01 11:05:04,556 - INFO - thread feeder-001 exit
+2025-05-01 11:05:04,556 - INFO - starting 1 parser threads...
+2025-05-01 11:05:04,557 - INFO - starting 1 downloader threads...
+2025-05-01 11:05:04,961 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0
+2025-05-01 11:05:05,180 - INFO - image #1	https://static.vecteezy.com/system/resources/previews/025/506/490/original/comfortable-office-chair-flat-line-color-isolated-object-furniture-for-decor-room-editable-clip-art-image-on-white-background-simple-outline-cartoon-spot-illustration-for-web-design-vector.jpg
+2025-05-01 11:05:06,482 - INFO - image #2	https://img.freepik.com/premium-vector/wooden-chair_642458-769.jpg
+2025-05-01 11:05:07,075 - INFO - image #3	https://images.woodenstreet.de/image/data/lounge-chairs/crisper-lounge-chair/updated/Beige Pomme/1.jpg
+2025-05-01 11:05:07,533 - INFO - image #4	https://m.media-amazon.com/images/I/71yeaWBMicL._SL1500_.jpg
+2025-05-01 11:05:07,734 - INFO - image #5	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-01 11:05:08,092 - INFO - image #6	https://m.media-amazon.com/images/I/71-rBfX1+gL._SL1500_.jpg
+2025-05-01 11:05:08,174 - ERROR - Response status code 406, file https://housing.com/news/wp-content/uploads/2022/12/Types-of-chair-FEATURE-compressed.jpg
+2025-05-01 11:05:08,535 - INFO - image #7	https://m.media-amazon.com/images/I/61i6JpUL1+L.jpg
+2025-05-01 11:05:08,812 - INFO - image #8	https://m.media-amazon.com/images/I/61fwId90HUL._SL1210_.jpg
+2025-05-01 11:05:09,375 - ERROR - Response status code 404, file http://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Set_of_fourteen_side_chairs_MET_DP110780.jpg
+2025-05-01 11:05:09,541 - INFO - image #9	https://www.nismaayadecor.in/cdn/shop/files/ernest-solid-teak-wood-rattan-chair.jpg
+2025-05-01 11:05:09,602 - INFO - image #10	https://m.media-amazon.com/images/I/71q32o2in-L.jpg
+2025-05-01 11:05:09,754 - INFO - image #11	https://m.media-amazon.com/images/I/71pfEEQ0LIL._SL1200_.jpg
+2025-05-01 11:05:10,880 - INFO - image #12	https://ohhappyday.com/wp-content/uploads/2007/07/chair1.jpg
+2025-05-01 11:05:11,035 - INFO - image #13	https://m.media-amazon.com/images/I/61yiyZXW9xL.jpg
+2025-05-01 11:05:11,408 - INFO - image #14	https://m.media-amazon.com/images/I/61RXN0RjfAL._SL1500_.jpg
+2025-05-01 11:05:11,868 - INFO - image #15	https://m.media-amazon.com/images/I/81cc8bJ49xL._SL1500_.jpg
+2025-05-01 11:05:11,970 - INFO - image #16	https://m.media-amazon.com/images/I/5165S3Ve67L._SL1500_.jpg
+2025-05-01 11:05:12,780 - INFO - image #17	https://cdn.rainforestitaly.com/webadmin/images/rfch05-1.jpg
+2025-05-01 11:05:13,401 - ERROR - Exception caught when downloading file https://www.librarylaser.com/3778-large_default/chair.jpg, error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), remaining retry times: 2
+2025-05-01 11:05:13,465 - ERROR - Exception caught when downloading file https://www.librarylaser.com/3778-large_default/chair.jpg, error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), remaining retry times: 1
+2025-05-01 11:05:13,539 - ERROR - Exception caught when downloading file https://www.librarylaser.com/3778-large_default/chair.jpg, error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), remaining retry times: 0
+2025-05-01 11:05:13,756 - INFO - no more page urls for thread parser-001 to parse
+2025-05-01 11:05:13,756 - INFO - thread parser-001 exit
+2025-05-01 11:05:18,539 - INFO - no more download task for thread downloader-001
+2025-05-01 11:05:18,539 - INFO - thread downloader-001 exit
+2025-05-01 11:05:18,560 - INFO - Crawling task done!
+2025-05-01 11:59:09,964 - ERROR - Crawl failed: Crawler.__init__() got an unexpected keyword argument 'request_kwargs'
+2025-05-01 12:01:34,391 - ERROR - Crawl failed: BingImageCrawler.crawl() got an unexpected keyword argument 'feeder_kwargs'
+2025-05-01 12:01:37,266 - ERROR - Crawl failed: BingImageCrawler.crawl() got an unexpected keyword argument 'feeder_kwargs'
+2025-05-02 08:59:15,171 - ERROR - Crawl failed: BingImageCrawler.crawl() got an unexpected keyword argument 'feeder_kwargs'
+2025-05-02 09:14:33,770 - INFO - start crawling...
+2025-05-02 09:14:33,771 - INFO - starting 1 feeder threads...
+2025-05-02 09:14:33,771 - INFO - thread feeder-001 exit
+2025-05-02 09:14:33,771 - INFO - starting 1 parser threads...
+2025-05-02 09:14:33,772 - INFO - starting 4 downloader threads...
+2025-05-02 09:14:34,266 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 09:14:34,387 - INFO - image #1	https://wallpapers.com/images/hd/chair-pictures-gsn48q7wvqwbhz1p.jpg
+2025-05-02 09:14:34,593 - INFO - image #2	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-02 09:14:34,663 - INFO - image #3	https://m.media-amazon.com/images/I/71q32o2in-L.jpg
+2025-05-02 09:14:35,733 - INFO - image #4	https://cdn.mos.cms.futurecdn.net/eR43H8cgz9SaR8NXMc7cg7-1200-80.jpg
+2025-05-02 09:14:36,369 - INFO - image #5	https://get.pxhere.com/photo/house-chair-interior-living-room-furniture-couch-product-armchair-1215021.jpg
+2025-05-02 09:14:36,447 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/190000/velka/chair-sits-1473239167Enu.jpg
+2025-05-02 09:14:36,849 - INFO - image #6	https://www.disd.edu/wp-content/uploads/archive/2014/10/dantescaarmchair.jpg
+2025-05-02 09:14:36,990 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/100000/velka/rocking-chair.jpg
+2025-05-02 09:14:37,338 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 09:14:37,579 - INFO - image #7	https://res.cloudinary.com/spacejoy/v1700631137/server/production/server/assets/655d9251a6f598000d423bcd/product_0_idp41258aogh.jpg
+2025-05-02 09:14:37,610 - INFO - image #8	https://cdn.mos.cms.futurecdn.net/9imDFSAa9rJ3JUi29chWm9.jpg
+2025-05-02 09:14:38,062 - INFO - image #9	https://cb2.scene7.com/is/image/CB2/DarioGreenBoucleChairSHF22/$web_pdp_main_carousel_md$/220426143009/dario-green-boucle-accent-chair.jpg
+2025-05-02 09:14:38,150 - INFO - image #10	https://cdn.rencdn.com/ashley/high/21105-21-ANGLE-SW-P1-KO.jpg
+2025-05-02 09:14:38,202 - INFO - image #11	https://www.alfordson.com.au/assets/full/DL_A-OCH-BT-FT-BK.jpg
+2025-05-02 09:14:38,399 - INFO - image #12	https://img.freepik.com/premium-vector/chair-cartoon_119631-407.jpg
+2025-05-02 09:14:38,491 - INFO - image #13	https://cdn.mos.cms.futurecdn.net/sAnYWsJK2Bdtm5BNBgsPJD-1200-80.jpg
+2025-05-02 09:14:38,590 - INFO - image #14	http://upload.wikimedia.org/wikipedia/commons/7/75/Florida_electric-chair.jpg
+2025-05-02 09:14:38,833 - INFO - image #15	https://images.secretlab.co/theme/common/gaming-chair-secretlab-splash-bg.jpg
+2025-05-02 09:14:38,899 - INFO - image #16	https://wallpapers.com/images/hd/chair-pictures-nbnkiqm542zblig3.jpg
+2025-05-02 09:14:39,289 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 09:14:39,350 - INFO - image #17	https://www.pcgamesn.com/wp-content/sites/pcgamesn/2022/09/Fortnite-Secretlab-gaming-chair-titan-evo-2022.jpg
+2025-05-02 09:14:39,519 - ERROR - Response status code 403, file https://preview.redd.it/love-weworks-interior-design-but-i-cant-stand-how-the-chair-v0-l9j40tikk9ja1.jpg
+2025-05-02 09:14:39,883 - INFO - image #18	https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2022/10/Secretlab-Lamborghini-Gaming-Chair.jpg
+2025-05-02 09:14:40,030 - INFO - image #19	https://img1.homary.com/mall/file/2022/08/23/439179476165bf3f9ceacd522ac4ed1c.jpg
+2025-05-02 09:14:40,359 - INFO - image #20	https://www.yankodesign.com/images/design_news/2022/08/auto-draft/sharing_joy_chair_4.jpg
+2025-05-02 09:14:40,440 - INFO - image #21	https://www.shutterstock.com/shutterstock/photos/508960732/display_1500/stock-photo--d-objects-a-wooden-chair-and-two-books-on-it-colored-illustration-isolated-on-white-background-508960732.jpg
+2025-05-02 09:14:40,687 - INFO - image #22	http://cdn.shopify.com/s/files/1/0482/8121/products/IMG_3475_lzn_1024x1024.jpg
+2025-05-02 09:14:40,703 - INFO - image #23	https://m.media-amazon.com/images/I/71dR6HGmuwL._AC_SL1500_.jpg
+2025-05-02 09:14:40,789 - INFO - image #24	https://media.wired.com/photos/640f8bc150a2c32c8d5d282d/2:3/w_1200,h_1800,c_limit/Branch-Verve-Chair-Gear.jpg
+2025-05-02 09:14:40,819 - INFO - image #25	https://m.media-amazon.com/images/I/81E3lCZaVzL.jpg
+2025-05-02 09:14:40,992 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/70000/velka/green-arm-chair.jpg
+2025-05-02 09:14:40,999 - INFO - image #26	https://m.media-amazon.com/images/I/81Na0-9F2vL._AC_SL1500_.jpg
+2025-05-02 09:14:42,042 - INFO - image #27	https://i0.wp.com/xboxera.com/wp-content/uploads/2022/11/FfXn9YdUYAAG7Lh.jpg
+2025-05-02 09:14:42,159 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/30000/velka/electric-chair.jpg
+2025-05-02 09:14:42,313 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/60000/velka/chair-1376205874s0L.jpg
+2025-05-02 09:14:42,313 - ERROR - Response status code 403, file https://c.pxhere.com/photos/f8/58/park_bench_bench_park-1101905.jpg
+2025-05-02 09:14:42,412 - INFO - image #28	https://www.gilanimobility.ae/wp-content/uploads/2020/01/Foldable-Over-Toilet-Aid-Commode-Chair-with-Toilet-Seat..jpg
+2025-05-02 09:14:42,459 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/40000/velka/rest-chair.jpg
+2025-05-02 09:14:42,520 - INFO - image #29	https://www.fetdom.com/cdn/shop/products/WechatIMG225.jpg
+2025-05-02 09:14:42,859 - INFO - image #30	https://i.pinimg.com/originals/a7/6e/58/a76e58fb95bf68ebf50893c29642b7cf.jpg
+2025-05-02 09:14:42,995 - INFO - no more page urls for thread parser-001 to parse
+2025-05-02 09:14:42,995 - INFO - thread parser-001 exit
+2025-05-02 09:14:47,427 - INFO - no more download task for thread downloader-004
+2025-05-02 09:14:47,427 - INFO - thread downloader-004 exit
+2025-05-02 09:14:47,474 - INFO - no more download task for thread downloader-003
+2025-05-02 09:14:47,474 - INFO - thread downloader-003 exit
+2025-05-02 09:14:47,521 - INFO - no more download task for thread downloader-001
+2025-05-02 09:14:47,521 - INFO - thread downloader-001 exit
+2025-05-02 09:14:47,871 - INFO - no more download task for thread downloader-002
+2025-05-02 09:14:47,871 - INFO - thread downloader-002 exit
+2025-05-02 09:14:48,777 - INFO - Crawling task done!
+2025-05-02 13:04:25,457 - INFO - start crawling...
+2025-05-02 13:04:25,457 - INFO - starting 1 feeder threads...
+2025-05-02 13:04:25,457 - INFO - thread feeder-001 exit
+2025-05-02 13:04:25,457 - INFO - starting 1 parser threads...
+2025-05-02 13:04:25,458 - INFO - starting 4 downloader threads...
+2025-05-02 13:04:25,874 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:04:26,053 - INFO - image #1	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-02 13:04:26,072 - INFO - image #2	https://wallpapers.com/images/hd/chair-pictures-gsn48q7wvqwbhz1p.jpg
+2025-05-02 13:04:26,181 - INFO - image #3	https://m.media-amazon.com/images/I/71q32o2in-L.jpg
+2025-05-02 13:04:27,010 - INFO - image #4	https://cdn.rencdn.com/ashley/high/21105-21-ANGLE-SW-P1-KO.jpg
+2025-05-02 13:04:27,732 - INFO - image #5	https://res.cloudinary.com/spacejoy/v1700631137/server/production/server/assets/655d9251a6f598000d423bcd/product_0_idp41258aogh.jpg
+2025-05-02 13:04:27,843 - INFO - image #6	https://get.pxhere.com/photo/house-chair-interior-living-room-furniture-couch-product-armchair-1215021.jpg
+2025-05-02 13:04:28,132 - INFO - image #7	https://cb2.scene7.com/is/image/CB2/DarioGreenBoucleChairSHF22/$web_pdp_main_carousel_md$/220426143009/dario-green-boucle-accent-chair.jpg
+2025-05-02 13:04:28,474 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:04:28,545 - INFO - image #8	https://www.alfordson.com.au/assets/full/DL_A-OCH-BT-FT-BK.jpg
+2025-05-02 13:04:28,731 - INFO - image #9	https://images.secretlab.co/theme/common/gaming-chair-secretlab-splash-bg.jpg
+2025-05-02 13:04:28,741 - INFO - image #10	https://cdn.mos.cms.futurecdn.net/9imDFSAa9rJ3JUi29chWm9.jpg
+2025-05-02 13:04:28,806 - INFO - image #11	https://wallpapers.com/images/hd/chair-pictures-nbnkiqm542zblig3.jpg
+2025-05-02 13:04:28,841 - INFO - image #12	https://img.freepik.com/premium-vector/chair-cartoon_119631-407.jpg
+2025-05-02 13:04:28,963 - INFO - image #13	https://img1.homary.com/mall/file/2022/08/23/439179476165bf3f9ceacd522ac4ed1c.jpg
+2025-05-02 13:04:28,993 - INFO - image #14	https://media.wired.com/photos/640f8bc150a2c32c8d5d282d/2:3/w_1200,h_1800,c_limit/Branch-Verve-Chair-Gear.jpg
+2025-05-02 13:04:29,013 - ERROR - Response status code 403, file https://preview.redd.it/love-weworks-interior-design-but-i-cant-stand-how-the-chair-v0-l9j40tikk9ja1.jpg
+2025-05-02 13:04:29,060 - INFO - image #15	https://cdn.mos.cms.futurecdn.net/sAnYWsJK2Bdtm5BNBgsPJD-1200-80.jpg
+2025-05-02 13:04:29,316 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:04:29,336 - INFO - image #16	https://www.yankodesign.com/images/design_news/2022/08/auto-draft/sharing_joy_chair_4.jpg
+2025-05-02 13:04:29,358 - INFO - image #17	https://cdn.mos.cms.futurecdn.net/eR43H8cgz9SaR8NXMc7cg7-1200-80.jpg
+2025-05-02 13:04:29,458 - INFO - image #18	https://m.media-amazon.com/images/I/81Na0-9F2vL._AC_SL1500_.jpg
+2025-05-02 13:04:29,598 - INFO - image #19	https://i0.wp.com/xboxera.com/wp-content/uploads/2022/11/FfXn9YdUYAAG7Lh.jpg
+2025-05-02 13:04:29,629 - INFO - image #20	https://www.disd.edu/wp-content/uploads/archive/2014/10/dantescaarmchair.jpg
+2025-05-02 13:04:29,863 - INFO - image #21	https://m.media-amazon.com/images/I/71dR6HGmuwL._AC_SL1500_.jpg
+2025-05-02 13:04:29,911 - INFO - image #22	https://www.pcgamesn.com/wp-content/sites/pcgamesn/2022/09/Fortnite-Secretlab-gaming-chair-titan-evo-2022.jpg
+2025-05-02 13:04:29,977 - INFO - image #23	https://www.fetdom.com/cdn/shop/products/WechatIMG225.jpg
+2025-05-02 13:04:30,018 - INFO - image #24	https://images.healthshots.com/healthshots/en/uploads/2023/07/07115231/chair-exercise.jpg
+2025-05-02 13:04:30,231 - INFO - image #25	https://m.media-amazon.com/images/I/81E3lCZaVzL.jpg
+2025-05-02 13:04:30,244 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=60&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:04:30,345 - INFO - image #26	https://i.pinimg.com/originals/a7/6e/58/a76e58fb95bf68ebf50893c29642b7cf.jpg
+2025-05-02 13:04:30,373 - ERROR - Response status code 403, file https://publicdomainpictures.net/pictures/30000/velka/electric-chair.jpg
+2025-05-02 13:04:30,518 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/190000/velka/chair-sits-1473239167Enu.jpg
+2025-05-02 13:04:30,622 - INFO - image #27	https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2022/10/Secretlab-Lamborghini-Gaming-Chair.jpg
+2025-05-02 13:04:30,771 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/70000/velka/green-arm-chair.jpg
+2025-05-02 13:04:30,934 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/100000/velka/rocking-chair.jpg
+2025-05-02 13:04:30,961 - INFO - image #28	http://upload.wikimedia.org/wikipedia/commons/7/75/Florida_electric-chair.jpg
+2025-05-02 13:04:31,022 - INFO - image #29	https://www.shutterstock.com/shutterstock/photos/508960732/display_1500/stock-photo--d-objects-a-wooden-chair-and-two-books-on-it-colored-illustration-isolated-on-white-background-508960732.jpg
+2025-05-02 13:04:31,515 - INFO - image #30	https://www.meme-arsenal.com/memes/60f8d00a60f125e3d26135fc518d8fd8.jpg
+2025-05-02 13:04:31,560 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/60000/velka/chair-1376205874s0L.jpg
+2025-05-02 13:04:31,646 - INFO - image #31	https://www.gilanimobility.ae/wp-content/uploads/2020/01/Foldable-Over-Toilet-Aid-Commode-Chair-with-Toilet-Seat..jpg
+2025-05-02 13:04:31,662 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/30000/velka/electric-chair.jpg
+2025-05-02 13:04:31,674 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/40000/velka/rest-chair.jpg
+2025-05-02 13:04:32,126 - ERROR - Response status code 403, file https://c.pxhere.com/photos/f8/58/park_bench_bench_park-1101905.jpg
+2025-05-02 13:04:32,131 - ERROR - Response status code 403, file https://c.pxhere.com/photos/67/18/chair_sit_calm-1133440.jpg
+2025-05-02 13:04:32,496 - INFO - image #32	https://i.pinimg.com/736x/25/4c/4f/254c4fe17adcf44213bf9dd10013f37c.jpg
+2025-05-02 13:04:33,232 - INFO - image #33	https://www.inspireusafoundation.org/wp-content/uploads/2022/12/captains-chair-leg-raise-benefits.jpg
+2025-05-02 13:04:33,518 - INFO - no more page urls for thread parser-001 to parse
+2025-05-02 13:04:33,518 - INFO - thread parser-001 exit
+2025-05-02 13:04:37,138 - INFO - no more download task for thread downloader-004
+2025-05-02 13:04:37,138 - INFO - thread downloader-004 exit
+2025-05-02 13:04:37,154 - INFO - no more download task for thread downloader-002
+2025-05-02 13:04:37,154 - INFO - thread downloader-002 exit
+2025-05-02 13:04:37,504 - INFO - no more download task for thread downloader-001
+2025-05-02 13:04:37,504 - INFO - thread downloader-001 exit
+2025-05-02 13:04:38,248 - INFO - no more download task for thread downloader-003
+2025-05-02 13:04:38,248 - INFO - thread downloader-003 exit
+2025-05-02 13:04:38,463 - INFO - Crawling task done!
+2025-05-02 13:04:38,463 - WARNING - Only downloaded 33/50 images
+2025-05-02 13:05:33,688 - INFO - start crawling...
+2025-05-02 13:05:33,688 - INFO - starting 1 feeder threads...
+2025-05-02 13:05:33,688 - INFO - thread feeder-001 exit
+2025-05-02 13:05:33,688 - INFO - starting 1 parser threads...
+2025-05-02 13:05:33,688 - INFO - starting 4 downloader threads...
+2025-05-02 13:05:34,231 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:05:34,343 - INFO - image #1	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-02 13:05:34,374 - INFO - image #2	https://wallpapers.com/images/hd/chair-pictures-gsn48q7wvqwbhz1p.jpg
+2025-05-02 13:05:34,417 - INFO - image #3	https://m.media-amazon.com/images/I/71q32o2in-L.jpg
+2025-05-02 13:05:34,726 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/190000/velka/chair-sits-1473239167Enu.jpg
+2025-05-02 13:05:35,000 - INFO - image #4	https://cb2.scene7.com/is/image/CB2/DarioGreenBoucleChairSHF22/$web_pdp_main_carousel_md$/220426143009/dario-green-boucle-accent-chair.jpg
+2025-05-02 13:05:35,884 - INFO - image #5	https://get.pxhere.com/photo/house-chair-interior-living-room-furniture-couch-product-armchair-1215021.jpg
+2025-05-02 13:05:35,933 - INFO - image #6	https://cdn.mos.cms.futurecdn.net/sAnYWsJK2Bdtm5BNBgsPJD-1200-80.jpg
+2025-05-02 13:05:35,951 - INFO - image #7	https://cdn.mos.cms.futurecdn.net/eR43H8cgz9SaR8NXMc7cg7-1200-80.jpg
+2025-05-02 13:05:36,042 - INFO - image #8	https://res.cloudinary.com/spacejoy/v1700631137/server/production/server/assets/655d9251a6f598000d423bcd/product_0_idp41258aogh.jpg
+2025-05-02 13:05:36,060 - INFO - image #9	https://www.disd.edu/wp-content/uploads/archive/2014/10/dantescaarmchair.jpg
+2025-05-02 13:05:36,241 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/100000/velka/rocking-chair.jpg
+2025-05-02 13:05:36,525 - INFO - image #10	https://cdn.rencdn.com/ashley/high/21105-21-ANGLE-SW-P1-KO.jpg
+2025-05-02 13:05:36,694 - INFO - image #11	https://www.alfordson.com.au/assets/full/DL_A-OCH-BT-FT-BK.jpg
+2025-05-02 13:05:36,820 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:05:36,928 - INFO - image #12	https://img.freepik.com/premium-vector/chair-cartoon_119631-407.jpg
+2025-05-02 13:05:37,142 - INFO - image #13	https://img1.homary.com/mall/file/2022/08/23/439179476165bf3f9ceacd522ac4ed1c.jpg
+2025-05-02 13:05:37,150 - INFO - image #14	http://upload.wikimedia.org/wikipedia/commons/7/75/Florida_electric-chair.jpg
+2025-05-02 13:05:37,190 - INFO - image #15	https://cdn.mos.cms.futurecdn.net/9imDFSAa9rJ3JUi29chWm9.jpg
+2025-05-02 13:05:37,197 - INFO - image #16	http://cdn.shopify.com/s/files/1/0482/8121/products/IMG_3475_lzn_1024x1024.jpg
+2025-05-02 13:05:37,248 - INFO - image #17	https://www.yankodesign.com/images/design_news/2022/08/auto-draft/sharing_joy_chair_4.jpg
+2025-05-02 13:05:37,280 - INFO - image #18	https://wallpapers.com/images/hd/chair-pictures-nbnkiqm542zblig3.jpg
+2025-05-02 13:05:37,345 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/70000/velka/green-arm-chair.jpg
+2025-05-02 13:05:37,418 - INFO - image #19	https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2022/10/Secretlab-Lamborghini-Gaming-Chair.jpg
+2025-05-02 13:05:37,523 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:05:37,594 - INFO - image #20	https://images.secretlab.co/theme/common/gaming-chair-secretlab-splash-bg.jpg
+2025-05-02 13:05:37,771 - INFO - image #21	https://www.pcgamesn.com/wp-content/sites/pcgamesn/2022/09/Fortnite-Secretlab-gaming-chair-titan-evo-2022.jpg
+2025-05-02 13:05:37,802 - INFO - image #22	https://cdn.mos.cms.futurecdn.net/9imDFSAa9rJ3JUi29chWm9-1200-80.jpg
+2025-05-02 13:05:37,882 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/30000/velka/electric-chair.jpg
+2025-05-02 13:05:37,951 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/60000/velka/chair-1376205874s0L.jpg
+2025-05-02 13:05:37,979 - ERROR - Response status code 403, file https://c.pxhere.com/photos/f8/58/park_bench_bench_park-1101905.jpg
+2025-05-02 13:05:38,043 - INFO - image #23	https://m.media-amazon.com/images/I/81E3lCZaVzL.jpg
+2025-05-02 13:05:38,105 - INFO - image #24	https://www.fetdom.com/cdn/shop/products/WechatIMG225.jpg
+2025-05-02 13:05:38,107 - INFO - image #25	https://i0.wp.com/xboxera.com/wp-content/uploads/2022/11/FfXn9YdUYAAG7Lh.jpg
+2025-05-02 13:05:38,222 - ERROR - Response status code 403, file https://preview.redd.it/love-weworks-interior-design-but-i-cant-stand-how-the-chair-v0-l9j40tikk9ja1.jpg
+2025-05-02 13:05:38,256 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/40000/velka/rest-chair.jpg
+2025-05-02 13:05:38,272 - INFO - image #26	https://www.shutterstock.com/shutterstock/photos/508960732/display_1500/stock-photo--d-objects-a-wooden-chair-and-two-books-on-it-colored-illustration-isolated-on-white-background-508960732.jpg
+2025-05-02 13:05:38,328 - INFO - image #27	https://www.gilanimobility.ae/wp-content/uploads/2020/01/Foldable-Over-Toilet-Aid-Commode-Chair-with-Toilet-Seat..jpg
+2025-05-02 13:05:39,882 - INFO - no more page urls for thread parser-001 to parse
+2025-05-02 13:05:39,882 - INFO - thread parser-001 exit
+2025-05-02 13:05:43,222 - INFO - no more download task for thread downloader-002
+2025-05-02 13:05:43,222 - INFO - thread downloader-002 exit
+2025-05-02 13:05:43,257 - INFO - no more download task for thread downloader-001
+2025-05-02 13:05:43,257 - INFO - thread downloader-001 exit
+2025-05-02 13:05:43,272 - INFO - no more download task for thread downloader-004
+2025-05-02 13:05:43,272 - INFO - thread downloader-004 exit
+2025-05-02 13:05:43,328 - INFO - no more download task for thread downloader-003
+2025-05-02 13:05:43,328 - INFO - thread downloader-003 exit
+2025-05-02 13:05:43,692 - INFO - Crawling task done!
+2025-05-02 13:05:43,692 - WARNING - Only downloaded 27/30 images
+2025-05-02 13:06:11,793 - INFO - start crawling...
+2025-05-02 13:06:11,793 - INFO - starting 1 feeder threads...
+2025-05-02 13:06:11,793 - INFO - thread feeder-001 exit
+2025-05-02 13:06:11,793 - INFO - starting 1 parser threads...
+2025-05-02 13:06:11,793 - INFO - starting 4 downloader threads...
+2025-05-02 13:06:12,147 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:06:12,244 - INFO - image #1	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-02 13:06:12,258 - INFO - image #2	https://wallpapers.com/images/hd/chair-pictures-gsn48q7wvqwbhz1p.jpg
+2025-05-02 13:06:12,262 - INFO - image #3	https://m.media-amazon.com/images/I/71q32o2in-L.jpg
+2025-05-02 13:06:12,651 - INFO - image #4	https://cdn.rencdn.com/ashley/high/21105-21-ANGLE-SW-P1-KO.jpg
+2025-05-02 13:06:12,726 - INFO - image #5	https://res.cloudinary.com/spacejoy/v1700631137/server/production/server/assets/655d9251a6f598000d423bcd/product_0_idp41258aogh.jpg
+2025-05-02 13:06:13,122 - INFO - image #6	https://www.alfordson.com.au/assets/full/DL_A-OCH-BT-FT-BK.jpg
+2025-05-02 13:06:13,208 - INFO - image #7	https://cb2.scene7.com/is/image/CB2/DarioGreenBoucleChairSHF22/$web_pdp_main_carousel_md$/220426143009/dario-green-boucle-accent-chair.jpg
+2025-05-02 13:06:13,572 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo
+2025-05-02 13:06:13,633 - INFO - image #8	https://images.secretlab.co/theme/common/gaming-chair-secretlab-splash-bg.jpg
+2025-05-02 13:06:13,708 - INFO - image #9	https://img1.homary.com/mall/file/2022/08/23/439179476165bf3f9ceacd522ac4ed1c.jpg
+2025-05-02 13:06:13,891 - INFO - image #10	https://get.pxhere.com/photo/house-chair-interior-living-room-furniture-couch-product-armchair-1215021.jpg
+2025-05-02 13:06:13,960 - INFO - image #11	https://cdn.mos.cms.futurecdn.net/9imDFSAa9rJ3JUi29chWm9.jpg
+2025-05-02 13:06:14,040 - INFO - image #12	https://img.freepik.com/premium-vector/chair-cartoon_119631-407.jpg
+2025-05-02 13:06:14,118 - INFO - image #13	https://wallpapers.com/images/hd/chair-pictures-nbnkiqm542zblig3.jpg
+2025-05-02 13:06:14,282 - INFO - image #14	https://media.wired.com/photos/640f8bc150a2c32c8d5d282d/2:3/w_1200,h_1800,c_limit/Branch-Verve-Chair-Gear.jpg
+2025-05-02 13:06:14,300 - ERROR - Response status code 403, file https://preview.redd.it/love-weworks-interior-design-but-i-cant-stand-how-the-chair-v0-l9j40tikk9ja1.jpg
+2025-05-02 13:06:14,380 - INFO - image #15	https://m.media-amazon.com/images/I/81Na0-9F2vL._AC_SL1500_.jpg
+2025-05-02 13:06:14,399 - INFO - image #16	https://cdn.mos.cms.futurecdn.net/sAnYWsJK2Bdtm5BNBgsPJD-1200-80.jpg
+2025-05-02 13:06:14,562 - INFO - image #17	https://images.healthshots.com/healthshots/en/uploads/2023/07/07115231/chair-exercise.jpg
+2025-05-02 13:06:14,568 - INFO - image #18	https://cdn.mos.cms.futurecdn.net/eR43H8cgz9SaR8NXMc7cg7-1200-80.jpg
+2025-05-02 13:06:14,659 - INFO - image #19	https://www.yankodesign.com/images/design_news/2022/08/auto-draft/sharing_joy_chair_4.jpg
+2025-05-02 13:06:14,742 - INFO - image #20	https://www.disd.edu/wp-content/uploads/archive/2014/10/dantescaarmchair.jpg
+2025-05-02 13:06:14,803 - INFO - image #21	https://i0.wp.com/xboxera.com/wp-content/uploads/2022/11/FfXn9YdUYAAG7Lh.jpg
+2025-05-02 13:06:15,031 - INFO - image #22	https://www.pcgamesn.com/wp-content/sites/pcgamesn/2022/09/Fortnite-Secretlab-gaming-chair-titan-evo-2022.jpg
+2025-05-02 13:06:16,313 - INFO - no more page urls for thread parser-001 to parse
+2025-05-02 13:06:16,313 - INFO - thread parser-001 exit
+2025-05-02 13:06:19,659 - INFO - no more download task for thread downloader-003
+2025-05-02 13:06:19,659 - INFO - thread downloader-003 exit
+2025-05-02 13:06:19,754 - INFO - no more download task for thread downloader-001
+2025-05-02 13:06:19,754 - INFO - thread downloader-001 exit
+2025-05-02 13:06:19,817 - INFO - no more download task for thread downloader-004
+2025-05-02 13:06:19,817 - INFO - thread downloader-004 exit
+2025-05-02 13:06:20,040 - INFO - no more download task for thread downloader-002
+2025-05-02 13:06:20,040 - INFO - thread downloader-002 exit
+2025-05-02 13:06:20,797 - INFO - Crawling task done!
+2025-05-12 11:37:13,702 - ERROR - Download error: name 'crawl_images' is not defined
+2025-05-12 11:37:18,588 - ERROR - Download error: name 'crawl_images' is not defined
+2025-05-12 11:41:04,324 - INFO - Loaded 601 OpenImages classes
+2025-05-12 11:42:01,989 - ERROR - Failed to fetch OpenImages metadata: list index out of range
+2025-05-12 11:42:02,009 - WARNING - OpenImages got only 0 images, falling back to Bing
+2025-05-12 11:42:02,009 - ERROR - Bing error: name 'URLS_DIR' is not defined

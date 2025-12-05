@@ -1,0 +1,382 @@
+2025-05-13 08:26:10,310 - INFO - Loaded 601 OpenImages classes
+2025-05-13 08:27:12,598 - INFO - Found 0 suitable images for class /m/01mzpv
+2025-05-13 08:27:12,617 - WARNING - OpenImages got only 0 images, falling back to Bing
+2025-05-13 08:27:12,618 - INFO - start crawling...
+2025-05-13 08:27:12,618 - INFO - starting 2 feeder threads...
+2025-05-13 08:27:12,619 - INFO - thread feeder-001 exit
+2025-05-13 08:27:12,619 - INFO - thread feeder-002 exit
+2025-05-13 08:27:12,619 - INFO - starting 2 parser threads...
+2025-05-13 08:27:12,621 - INFO - starting 8 downloader threads...
+2025-05-13 08:27:12,961 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:27:13,091 - INFO - image #1	https://m.media-amazon.com/images/I/81Y5EictcLL.jpg
+2025-05-13 08:27:13,091 - INFO - image #2	https://m.media-amazon.com/images/I/71aPQ-yxpAL.jpg
+2025-05-13 08:27:13,138 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:27:13,168 - INFO - image #3	https://m.media-amazon.com/images/I/810rkuB2QkL.jpg
+2025-05-13 08:27:13,265 - INFO - image #4	https://www.yankodesign.com/images/design_news/2022/08/auto-draft/sharing_joy_chair_4.jpg
+2025-05-13 08:27:13,284 - INFO - image #5	https://images.secretlab.co/theme/common/gaming-chair-secretlab-splash-bg.jpg
+2025-05-13 08:27:13,366 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:27:13,397 - INFO - image #6	https://wallpapers.com/images/hd/chair-pictures-nbnkiqm542zblig3.jpg
+2025-05-13 08:27:13,451 - INFO - image #7	https://static.vecteezy.com/system/resources/previews/004/292/835/original/cartoon-chair-illustration-free-vector.jpg
+2025-05-13 08:27:13,452 - INFO - image #8	https://static.turbosquid.com/Preview/2014/07/10__06_04_57/7.png0c99d10f-18a4-4b79-b5e7-b0f816801bfcZoom.jpg
+2025-05-13 08:27:13,497 - INFO - image #9	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-13 08:27:13,755 - INFO - image #10	https://www.markparrish.co.uk/wp-content/uploads/2022/12/rupert-oliver-12.jpg
+2025-05-13 08:27:13,809 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=60&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:27:13,831 - INFO - image #11	https://m.media-amazon.com/images/I/91fRxm-LEGS.jpg
+2025-05-13 08:27:13,948 - INFO - image #12	https://img.vntg.com/large/16647867369222/barrel-chair-by-frank-lloyd-wright-for-cassina-1980s.jpg
+2025-05-13 08:27:13,948 - INFO - image #13	https://images.secretlab.co/theme/common/gaming-chair-secretlab-work-set-up.jpg
+2025-05-13 08:27:14,018 - INFO - image #14	https://i.pinimg.com/originals/a4/f9/3f/a4f93ff6818f3247a7ade322c2d29084.jpg
+2025-05-13 08:27:14,187 - INFO - image #15	https://d31eqxppr3nlos.cloudfront.net/wp-content/uploads/2014/07/Folding-Adirondack-Chair.jpg
+2025-05-13 08:27:14,390 - INFO - image #16	https://tryingdrawing.com/wp-content/uploads/How-to-draw-chair.jpg
+2025-05-13 08:27:14,512 - INFO - image #17	https://cb2.scene7.com/is/image/CB2/DarioGreenBoucleChairSHF22/$web_pdp_main_carousel_md$/220426143009/dario-green-boucle-accent-chair.jpg
+2025-05-13 08:27:14,645 - INFO - image #18	https://img.freepik.com/premium-vector/chair-cartoon_119631-407.jpg
+2025-05-13 08:27:14,716 - INFO - image #19	https://www.gentlemansgazette.com/wp-content/uploads/2015/10/A-completely-adjustable-ergonomic-chair-900x900.jpg
+2025-05-13 08:27:14,857 - INFO - image #20	https://images.furnituredealer.net/img/products/hooker_furniture/color/conner--506075203_cc503-sw-039-b1.jpg
+2025-05-13 08:27:14,918 - INFO - image #21	https://i0.wp.com/xboxera.com/wp-content/uploads/2022/11/FfXn9YdUYAAG7Lh.jpg
+2025-05-13 08:27:14,941 - INFO - image #22	https://m.media-amazon.com/images/I/81E3lCZaVzL.jpg
+2025-05-13 08:27:14,948 - INFO - image #23	https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2023/07/Secretlab-Jhin-Edition-Gaming-Chair-1.jpg
+2025-05-13 08:27:15,218 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=80&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:27:15,381 - INFO - image #24	https://i.pinimg.com/originals/a7/6e/58/a76e58fb95bf68ebf50893c29642b7cf.jpg
+2025-05-13 08:27:15,451 - INFO - image #25	https://cb2.scene7.com/is/image/CB2/FitzCreamBclSwivelChrSHS23/$web_pdp_main_carousel_lg$/221230150424/fitz-channeled-white-boucle-swivel-chair.jpg
+2025-05-13 08:27:15,561 - INFO - image #26	https://images.furnituredealer.net/img/products/palliser/color/theo 42002_42002-32-b.jpg
+2025-05-13 08:27:15,629 - ERROR - Response status code 403, file https://preview.redd.it/love-weworks-interior-design-but-i-cant-stand-how-the-chair-v0-l9j40tikk9ja1.jpg
+2025-05-13 08:27:15,642 - INFO - image #27	https://cb.scene7.com/is/image/Crate/ParticuliereChairSOSSF22/$web_pdp_main_carousel_high$/220307091403/particuliere-shearling-accent-chair-by-athena-calderone.jpg
+2025-05-13 08:27:15,688 - INFO - image #28	https://m.media-amazon.com/images/I/71dR6HGmuwL._AC_SL1500_.jpg
+2025-05-13 08:27:15,760 - INFO - image #29	https://www.alfordson.com.au/assets/full/DL_A-OCH-BT-FT-BK.jpg
+2025-05-13 08:27:16,218 - INFO - image #30	https://emag.archiexpo.com/wp-content/uploads/sites/7/oto-chair.jpg
+2025-05-13 08:27:16,294 - INFO - image #31	https://cdn3.vectorstock.com/i/1000x1000/87/02/trace-and-color-for-kids-chair-vector-41728702.jpg
+2025-05-13 08:27:16,307 - INFO - image #32	https://i.pinimg.com/originals/f9/95/21/f995210ab71685b3a7584aaa5f1e3f8c.jpg
+2025-05-13 08:27:16,598 - INFO - image #33	https://ae01.alicdn.com/kf/S8a022ed063704248a38105e86c2eea79R/Big-Anime-Suzume-Chair-Suzuki-Daijin-Cat-Stuffed-Cartoon-Suzume-No-Tojimari-Chair-Cosplay-Props-Birthday.jpg
+2025-05-13 08:27:16,721 - INFO - image #34	https://i.pinimg.com/736x/25/4c/4f/254c4fe17adcf44213bf9dd10013f37c.jpg
+2025-05-13 08:27:16,951 - INFO - image #35	https://cdn.shopify.com/s/files/1/0525/0606/7131/products/125A8580.jpg
+2025-05-13 08:27:16,957 - INFO - no more page urls for thread parser-001 to parse
+2025-05-13 08:27:16,957 - INFO - thread parser-001 exit
+2025-05-13 08:27:17,058 - INFO - image #36	https://www.gilanimobility.ae/wp-content/uploads/2020/01/Foldable-Over-Toilet-Aid-Commode-Chair-with-Toilet-Seat..jpg
+2025-05-13 08:27:17,234 - INFO - no more page urls for thread parser-002 to parse
+2025-05-13 08:27:17,234 - INFO - thread parser-002 exit
+2025-05-13 08:27:17,368 - INFO - image #37	https://s3.amazonaws.com/product-images.healiohealth.com/19454/snuggleback-pink.jpg
+2025-05-13 08:27:17,373 - INFO - image #38	https://www.meme-arsenal.com/memes/60f8d00a60f125e3d26135fc518d8fd8.jpg
+2025-05-13 08:27:17,683 - INFO - image #39	https://cdn.shopify.com/s/files/1/0571/5545/3094/products/WechatIMG225.jpg
+2025-05-13 08:27:18,658 - INFO - image #40	https://i.kym-cdn.com/photos/images/original/002/443/307/7a0.jpg
+2025-05-13 08:27:21,609 - INFO - no more download task for thread downloader-002
+2025-05-13 08:27:21,609 - INFO - thread downloader-002 exit
+2025-05-13 08:27:21,725 - INFO - no more download task for thread downloader-003
+2025-05-13 08:27:21,725 - INFO - thread downloader-003 exit
+2025-05-13 08:27:21,966 - INFO - no more download task for thread downloader-007
+2025-05-13 08:27:21,966 - INFO - thread downloader-007 exit
+2025-05-13 08:27:22,059 - INFO - no more download task for thread downloader-001
+2025-05-13 08:27:22,059 - INFO - thread downloader-001 exit
+2025-05-13 08:27:22,368 - INFO - no more download task for thread downloader-005
+2025-05-13 08:27:22,368 - INFO - thread downloader-005 exit
+2025-05-13 08:27:22,384 - INFO - no more download task for thread downloader-008
+2025-05-13 08:27:22,384 - INFO - thread downloader-008 exit
+2025-05-13 08:27:22,691 - INFO - no more download task for thread downloader-004
+2025-05-13 08:27:22,691 - INFO - thread downloader-004 exit
+2025-05-13 08:27:23,662 - INFO - no more download task for thread downloader-006
+2025-05-13 08:27:23,662 - INFO - thread downloader-006 exit
+2025-05-13 08:27:24,627 - INFO - Crawling task done!
+2025-05-13 08:27:24,628 - INFO - Logged 0 unique URLs (0 duplicates)
+2025-05-13 08:35:12,236 - INFO - Loaded 601 OpenImages classes
+2025-05-13 08:36:14,744 - INFO - Found 0 suitable images for class /m/01mzpv
+2025-05-13 08:36:14,760 - WARNING - OpenImages got only 0 images, falling back to Bing
+2025-05-13 08:36:14,761 - INFO - start crawling...
+2025-05-13 08:36:14,761 - INFO - starting 2 feeder threads...
+2025-05-13 08:36:14,762 - INFO - thread feeder-001 exit
+2025-05-13 08:36:14,763 - INFO - thread feeder-002 exit
+2025-05-13 08:36:14,763 - INFO - starting 2 parser threads...
+2025-05-13 08:36:14,764 - INFO - starting 8 downloader threads...
+2025-05-13 08:36:15,151 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:36:15,157 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:36:15,298 - INFO - image #1	https://m.media-amazon.com/images/I/81Y5EictcLL.jpg
+2025-05-13 08:36:15,298 - INFO - image #2	https://img.freepik.com/premium-vector/chair-cartoon_119631-407.jpg
+2025-05-13 08:36:15,311 - INFO - image #3	https://m.media-amazon.com/images/I/810rkuB2QkL.jpg
+2025-05-13 08:36:15,373 - INFO - image #4	https://cb2.scene7.com/is/image/CB2/DarioGreenBoucleChairSHF22/$web_pdp_main_carousel_md$/220426143009/dario-green-boucle-accent-chair.jpg
+2025-05-13 08:36:15,425 - INFO - image #5	https://wallpapers.com/images/hd/chair-pictures-nbnkiqm542zblig3.jpg
+2025-05-13 08:36:15,490 - INFO - image #6	https://images.secretlab.co/theme/common/gaming-chair-secretlab-splash-bg.jpg
+2025-05-13 08:36:15,541 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:36:15,551 - INFO - image #7	https://i0.wp.com/xboxera.com/wp-content/uploads/2022/11/FfXn9YdUYAAG7Lh.jpg
+2025-05-13 08:36:15,618 - INFO - image #8	https://m.media-amazon.com/images/I/71vU9LYtIeL.jpg
+2025-05-13 08:36:15,629 - INFO - image #9	https://ae01.alicdn.com/kf/S8a022ed063704248a38105e86c2eea79R/Big-Anime-Suzume-Chair-Suzuki-Daijin-Cat-Stuffed-Cartoon-Suzume-No-Tojimari-Chair-Cosplay-Props-Birthday.jpg
+2025-05-13 08:36:15,637 - INFO - image #10	https://static.vecteezy.com/system/resources/previews/004/292/835/original/cartoon-chair-illustration-free-vector.jpg
+2025-05-13 08:36:15,841 - INFO - image #11	https://www.yankodesign.com/images/design_news/2022/08/auto-draft/sharing_joy_chair_4.jpg
+2025-05-13 08:36:15,914 - INFO - image #12	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-13 08:36:16,028 - INFO - image #13	https://m.media-amazon.com/images/I/91fRxm-LEGS.jpg
+2025-05-13 08:36:16,051 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=60&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:36:16,077 - INFO - image #14	https://img.vntg.com/large/16647867369222/barrel-chair-by-frank-lloyd-wright-for-cassina-1980s.jpg
+2025-05-13 08:36:16,157 - INFO - image #15	https://cb.scene7.com/is/image/Crate/ParticuliereChairSOSSF22/$web_pdp_main_carousel_high$/220307091403/particuliere-shearling-accent-chair-by-athena-calderone.jpg
+2025-05-13 08:36:16,213 - INFO - image #16	https://tryingdrawing.com/wp-content/uploads/How-to-draw-chair.jpg
+2025-05-13 08:36:16,231 - INFO - image #17	https://i.pinimg.com/originals/a4/f9/3f/a4f93ff6818f3247a7ade322c2d29084.jpg
+2025-05-13 08:36:16,365 - INFO - image #18	https://www.gentlemansgazette.com/wp-content/uploads/2015/10/A-completely-adjustable-ergonomic-chair-900x900.jpg
+2025-05-13 08:36:16,424 - INFO - image #19	https://images.secretlab.co/theme/common/gaming-chair-secretlab-work-set-up.jpg
+2025-05-13 08:36:16,578 - INFO - image #20	https://d31eqxppr3nlos.cloudfront.net/wp-content/uploads/2014/07/Folding-Adirondack-Chair.jpg
+2025-05-13 08:36:16,611 - INFO - image #21	https://cb2.scene7.com/is/image/CB2/FitzCreamBclSwivelChrSHS23/$web_pdp_main_carousel_lg$/221230150424/fitz-channeled-white-boucle-swivel-chair.jpg
+2025-05-13 08:36:16,648 - INFO - image #22	https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2023/07/Secretlab-Jhin-Edition-Gaming-Chair-1.jpg
+2025-05-13 08:36:16,741 - INFO - image #23	https://www.markparrish.co.uk/wp-content/uploads/2022/12/rupert-oliver-12.jpg
+2025-05-13 08:36:16,790 - INFO - image #24	http://cdn.shopify.com/s/files/1/0482/8121/products/IMG_3475_lzn_1024x1024.jpg
+2025-05-13 08:36:16,859 - INFO - image #25	https://i.pinimg.com/originals/a7/6e/58/a76e58fb95bf68ebf50893c29642b7cf.jpg
+2025-05-13 08:36:16,864 - INFO - image #26	https://cdn.shopify.com/s/files/1/0525/0606/7131/products/125A8580.jpg
+2025-05-13 08:36:16,931 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=80&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 08:36:16,990 - ERROR - Response status code 403, file https://preview.redd.it/love-weworks-interior-design-but-i-cant-stand-how-the-chair-v0-l9j40tikk9ja1.jpg
+2025-05-13 08:36:16,995 - INFO - image #27	https://cdn.shopify.com/s/files/1/0571/5545/3094/products/WechatIMG225.jpg
+2025-05-13 08:36:17,016 - INFO - image #28	https://m.media-amazon.com/images/I/81E3lCZaVzL.jpg
+2025-05-13 08:36:17,060 - INFO - image #29	https://images.furnituredealer.net/img/products/hooker_furniture/color/conner--506075203_cc503-sw-039-b1.jpg
+2025-05-13 08:36:17,114 - INFO - image #30	https://m.media-amazon.com/images/I/71dR6HGmuwL._AC_SL1500_.jpg
+2025-05-13 08:36:17,264 - INFO - image #31	https://cdn3.vectorstock.com/i/1000x1000/87/02/trace-and-color-for-kids-chair-vector-41728702.jpg
+2025-05-13 08:36:17,319 - INFO - image #32	https://i.pinimg.com/originals/f9/95/21/f995210ab71685b3a7584aaa5f1e3f8c.jpg
+2025-05-13 08:36:17,422 - INFO - image #33	https://images.furnituredealer.net/img/products/palliser/color/theo 42002_42002-32-b.jpg
+2025-05-13 08:36:17,451 - INFO - image #34	https://static.turbosquid.com/Preview/2014/07/10__06_04_57/7.png0c99d10f-18a4-4b79-b5e7-b0f816801bfcZoom.jpg
+2025-05-13 08:36:17,469 - INFO - image #35	https://emag.archiexpo.com/wp-content/uploads/sites/7/oto-chair.jpg
+2025-05-13 08:36:17,587 - INFO - image #36	https://i.pinimg.com/736x/25/4c/4f/254c4fe17adcf44213bf9dd10013f37c.jpg
+2025-05-13 08:36:17,672 - INFO - image #37	https://www.meme-arsenal.com/memes/60f8d00a60f125e3d26135fc518d8fd8.jpg
+2025-05-13 08:36:17,878 - INFO - image #38	https://www.gilanimobility.ae/wp-content/uploads/2020/01/Foldable-Over-Toilet-Aid-Commode-Chair-with-Toilet-Seat..jpg
+2025-05-13 08:36:18,794 - INFO - no more page urls for thread parser-001 to parse
+2025-05-13 08:36:18,794 - INFO - thread parser-001 exit
+2025-05-13 08:36:18,944 - INFO - no more page urls for thread parser-002 to parse
+2025-05-13 08:36:18,944 - INFO - thread parser-002 exit
+2025-05-13 08:36:19,062 - INFO - image #39	https://i.kym-cdn.com/photos/images/original/002/443/307/7a0.jpg
+2025-05-13 08:36:19,508 - INFO - image #40	https://s3.amazonaws.com/product-images.healiohealth.com/19454/snuggleback-pink.jpg
+2025-05-13 08:36:20,268 - INFO - image #41	https://www.alfordson.com.au/assets/full/DL_A-OCH-BT-FT-BK.jpg
+2025-05-13 08:36:22,459 - INFO - no more download task for thread downloader-008
+2025-05-13 08:36:22,459 - INFO - thread downloader-008 exit
+2025-05-13 08:36:22,475 - INFO - no more download task for thread downloader-002
+2025-05-13 08:36:22,475 - INFO - thread downloader-002 exit
+2025-05-13 08:36:22,601 - INFO - no more download task for thread downloader-007
+2025-05-13 08:36:22,601 - INFO - thread downloader-007 exit
+2025-05-13 08:36:22,685 - INFO - no more download task for thread downloader-005
+2025-05-13 08:36:22,685 - INFO - thread downloader-005 exit
+2025-05-13 08:36:22,898 - INFO - no more download task for thread downloader-004
+2025-05-13 08:36:22,898 - INFO - thread downloader-004 exit
+2025-05-13 08:36:24,071 - INFO - no more download task for thread downloader-003
+2025-05-13 08:36:24,071 - INFO - thread downloader-003 exit
+2025-05-13 08:36:24,524 - INFO - no more download task for thread downloader-006
+2025-05-13 08:36:24,524 - INFO - thread downloader-006 exit
+2025-05-13 08:36:25,277 - INFO - no more download task for thread downloader-001
+2025-05-13 08:36:25,277 - INFO - thread downloader-001 exit
+2025-05-13 08:36:25,772 - INFO - Crawling task done!
+2025-05-13 08:36:25,772 - INFO - Logged 0 unique URLs (0 duplicates)
+2025-05-13 09:00:46,524 - INFO - Loaded 601 OpenImages classes
+2025-05-13 09:01:48,946 - INFO - Found 0 suitable images for class /m/0bt9lr
+2025-05-13 09:01:48,961 - WARNING - OpenImages got only 0 images, falling back to Bing
+2025-05-13 09:01:48,961 - INFO - start crawling...
+2025-05-13 09:01:48,961 - INFO - starting 2 feeder threads...
+2025-05-13 09:01:48,961 - INFO - thread feeder-001 exit
+2025-05-13 09:01:48,961 - INFO - thread feeder-002 exit
+2025-05-13 09:01:48,961 - INFO - starting 2 parser threads...
+2025-05-13 09:01:48,961 - INFO - starting 8 downloader threads...
+2025-05-13 09:01:49,297 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 09:01:49,347 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 09:01:49,410 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/160000/velka/dog-cartoon-2.jpg
+2025-05-13 09:01:49,417 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/180000/velka/dog-using-laptop-computer.jpg
+2025-05-13 09:01:49,460 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/40000/velka/city-dog-1360986350fHL.jpg
+2025-05-13 09:01:49,507 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/dog-cartoon.jpg
+2025-05-13 09:01:49,510 - INFO - image #1	https://m.media-amazon.com/images/I/71EeRXA0I1L.jpg
+2025-05-13 09:01:49,587 - INFO - image #2	https://m.media-amazon.com/images/I/81GFUljnd5L._AC_SL1500_.jpg
+2025-05-13 09:01:49,607 - INFO - image #3	https://i.redd.it/kkbeu4fcg5bb1.jpg
+2025-05-13 09:01:49,670 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 09:01:49,830 - INFO - image #4	https://static.vecteezy.com/system/resources/previews/005/162/375/original/cartoon-funny-little-dog-playing-ball-free-vector.jpg
+2025-05-13 09:01:50,130 - INFO - image #5	https://static.vecteezy.com/system/resources/previews/007/960/280/original/cute-baby-dog-cartoon-character-free-vector.jpg
+2025-05-13 09:01:50,227 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/rough-collie-dog-1364826831vnm.jpg
+2025-05-13 09:01:50,246 - INFO - image #6	http://3.bp.blogspot.com/-2bppEurQ7F8/TuZHc_3Z32I/AAAAAAAAAJk/_gr_gr_MUa0/s1600/happy_cartoon_dog.jpg
+2025-05-13 09:01:50,297 - INFO - image #7	https://static.vecteezy.com/system/resources/previews/012/885/462/original/cute-little-dog-running-cartoon-illustration-vector.jpg
+2025-05-13 09:01:50,310 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/60000/velka/cute-puppy-dog-13787538957mW.jpg
+2025-05-13 09:01:50,327 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/boxer-dog-1366931455yT8.jpg
+2025-05-13 09:01:50,397 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/50000/velka/dog-1372846324D4I.jpg
+2025-05-13 09:01:50,507 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=60&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 09:01:50,516 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/40000/velka/happy-dog-running.jpg
+2025-05-13 09:01:50,586 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=80&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 09:01:50,816 - ERROR - Response status code 403, file https://c.pxhere.com/photos/49/41/golden_retriever_meadow_dog_landscape_summer_blue_sky-898979.jpg
+2025-05-13 09:01:50,887 - INFO - image #8	https://cdn.outsideonline.com/wp-content/uploads/2023/05/bobi_sq.jpg
+2025-05-13 09:01:50,900 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/60000/velka/dog-1376774356C4M.jpg
+2025-05-13 09:01:50,977 - INFO - image #9	https://img.ifunny.co/images/852891342703e11d7cc5827b59a2d4b1ce35db698eae94b48479bb8fcc16493f_1.jpg
+2025-05-13 09:01:51,046 - INFO - image #10	https://ph-test-11.slatic.net/p/e6ee538868a9d40976f314961d4ed7bb.jpg
+2025-05-13 09:01:51,117 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/cute-dog-1363793687q7j.jpg
+2025-05-13 09:01:51,247 - INFO - image #11	https://www.chagrinfallspetclinic.com/wp-content/uploads/2007/07/gsd.jpg
+2025-05-13 09:01:51,277 - INFO - image #12	https://i.pinimg.com/originals/53/63/6b/53636bcd72f29444701e5c2a7bc2f4e9.jpg
+2025-05-13 09:01:51,277 - ERROR - Response status code 403, file https://c.pxhere.com/photos/35/5a/dog_beige_fur_animal_pet_portrait_cute_light_brown-537484.jpg
+2025-05-13 09:01:51,327 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/60000/velka/dog-running-1377898463W59.jpg
+2025-05-13 09:01:51,447 - INFO - image #13	https://www.singmyname.co.uk/wp-content/uploads/2020/11/labdog-1-of-1.jpg
+2025-05-13 09:01:51,527 - INFO - image #14	https://images.template.net/76476/free-hound-dog-vector-edit-online.jpg
+2025-05-13 09:01:51,581 - ERROR - Response status code 403, file https://c.pxhere.com/photos/12/ea/collie_mini_colli_young_animal_dog_cute_sweet_animal_fur-807277.jpg
+2025-05-13 09:01:51,737 - INFO - image #15	https://nypost.com/wp-content/uploads/sites/2/2022/12/worlds-cutest-dog-2.jpg
+2025-05-13 09:01:51,817 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/190000/velka/cartoon-dog-1.jpg
+2025-05-13 09:01:51,877 - ERROR - Response status code 403, file https://c.pxhere.com/photos/1e/a6/dogs_pets_people_animals_landscape_panama_happy_attentive_dog_male_and_female-454886.jpg
+2025-05-13 09:01:51,907 - INFO - image #16	https://ae01.alicdn.com/kf/S008d8d6214794858b9d42ca1ae3ba9afa/Electric-Dog-Toys-Smart-Dog-Ball-Toys-For-Dogs-Funny-Auto-Rolling-Ball-Self-moving-Puppy.jpg
+2025-05-13 09:01:51,989 - ERROR - Response status code 403, file https://c.pxhere.com/photos/09/b6/felix_dog_however-1372690.jpg
+2025-05-13 09:01:52,275 - INFO - image #17	https://hugelolcdn.com/i/504901.jpg
+2025-05-13 09:01:52,745 - INFO - image #18	https://i.kym-cdn.com/photos/images/original/002/610/811/376.jpg
+2025-05-13 09:01:52,957 - INFO - image #19	https://cdn.verbub.com/images/thee-dog-was-much-happier-before-her-456498.jpg
+2025-05-13 09:01:53,057 - INFO - no more page urls for thread parser-002 to parse
+2025-05-13 09:01:53,057 - INFO - thread parser-002 exit
+2025-05-13 09:01:53,117 - INFO - image #20	https://hideousslots.com/wp-content/uploads/2023/01/dog-logo.jpg
+2025-05-13 09:01:53,250 - INFO - no more page urls for thread parser-001 to parse
+2025-05-13 09:01:53,250 - INFO - thread parser-001 exit
+2025-05-13 09:01:56,886 - INFO - no more download task for thread downloader-002
+2025-05-13 09:01:56,886 - INFO - thread downloader-002 exit
+2025-05-13 09:01:56,917 - INFO - no more download task for thread downloader-008
+2025-05-13 09:01:56,917 - INFO - no more download task for thread downloader-007
+2025-05-13 09:01:56,917 - INFO - thread downloader-008 exit
+2025-05-13 09:01:56,917 - INFO - thread downloader-007 exit
+2025-05-13 09:01:56,996 - INFO - no more download task for thread downloader-005
+2025-05-13 09:01:56,996 - INFO - thread downloader-005 exit
+2025-05-13 09:01:57,280 - INFO - no more download task for thread downloader-003
+2025-05-13 09:01:57,280 - INFO - thread downloader-003 exit
+2025-05-13 09:01:57,754 - INFO - no more download task for thread downloader-006
+2025-05-13 09:01:57,754 - INFO - thread downloader-006 exit
+2025-05-13 09:01:57,975 - INFO - no more download task for thread downloader-004
+2025-05-13 09:01:57,975 - INFO - thread downloader-004 exit
+2025-05-13 09:01:58,131 - INFO - no more download task for thread downloader-001
+2025-05-13 09:01:58,131 - INFO - thread downloader-001 exit
+2025-05-13 09:01:58,973 - INFO - Crawling task done!
+2025-05-13 09:01:58,973 - INFO - Logged 0 unique URLs (0 duplicates)
+2025-05-13 11:03:52,112 - INFO - Loaded 601 OpenImages classes
+2025-05-13 11:04:54,267 - INFO - Found 0 suitable images for class /m/0bt9lr
+2025-05-13 11:04:54,289 - WARNING - OpenImages got only 0 images, falling back to Bing
+2025-05-13 11:04:54,289 - INFO - start crawling...
+2025-05-13 11:04:54,289 - INFO - starting 2 feeder threads...
+2025-05-13 11:04:54,289 - INFO - thread feeder-001 exit
+2025-05-13 11:04:54,289 - INFO - thread feeder-002 exit
+2025-05-13 11:04:54,289 - INFO - starting 2 parser threads...
+2025-05-13 11:04:54,289 - INFO - starting 8 downloader threads...
+2025-05-13 11:04:54,683 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:04:54,753 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:04:54,808 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/boxer-dog-1366931455yT8.jpg
+2025-05-13 11:04:54,815 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/50000/velka/dog-1372846324D4I.jpg
+2025-05-13 11:04:54,829 - INFO - image #1	https://i.pinimg.com/originals/53/63/6b/53636bcd72f29444701e5c2a7bc2f4e9.jpg
+2025-05-13 11:04:54,829 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/rough-collie-dog-1364826831vnm.jpg
+2025-05-13 11:04:54,850 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/60000/velka/cute-puppy-dog-13787538957mW.jpg
+2025-05-13 11:04:54,899 - INFO - image #2	https://cdn.outsideonline.com/wp-content/uploads/2023/05/bobi_sq.jpg
+2025-05-13 11:04:54,932 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/40000/velka/happy-dog-running.jpg
+2025-05-13 11:04:54,982 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/cute-dog-1363793687q7j.jpg
+2025-05-13 11:04:55,004 - INFO - image #3	https://i.redd.it/kkbeu4fcg5bb1.jpg
+2025-05-13 11:04:55,075 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/40000/velka/city-dog-1360986350fHL.jpg
+2025-05-13 11:04:55,077 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/60000/velka/dog-1376774356C4M.jpg
+2025-05-13 11:04:55,078 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/160000/velka/dog-cartoon-2.jpg
+2025-05-13 11:04:55,166 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/60000/velka/dog-running-1377898463W59.jpg
+2025-05-13 11:04:55,247 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/180000/velka/dog-using-laptop-computer.jpg
+2025-05-13 11:04:55,250 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:04:55,350 - INFO - image #4	https://nypost.com/wp-content/uploads/sites/2/2022/12/worlds-cutest-dog-2.jpg
+2025-05-13 11:04:55,423 - ERROR - Response status code 403, file https://c.pxhere.com/photos/1e/a6/dogs_pets_people_animals_landscape_panama_happy_attentive_dog_male_and_female-454886.jpg
+2025-05-13 11:04:55,579 - ERROR - Response status code 403, file https://c.pxhere.com/photos/49/41/golden_retriever_meadow_dog_landscape_summer_blue_sky-898979.jpg
+2025-05-13 11:04:55,579 - ERROR - Response status code 403, file https://c.pxhere.com/photos/35/5a/dog_beige_fur_animal_pet_portrait_cute_light_brown-537484.jpg
+2025-05-13 11:04:55,604 - ERROR - Response status code 403, file https://c.pxhere.com/photos/12/ea/collie_mini_colli_young_animal_dog_cute_sweet_animal_fur-807277.jpg
+2025-05-13 11:04:55,651 - ERROR - Response status code 403, file http://www.publicdomainpictures.net/pictures/40000/velka/dog-cartoon.jpg
+2025-05-13 11:04:55,716 - INFO - image #5	https://static.vecteezy.com/system/resources/previews/012/885/462/original/cute-little-dog-running-cartoon-illustration-vector.jpg
+2025-05-13 11:04:55,750 - INFO - image #6	http://3.bp.blogspot.com/-2bppEurQ7F8/TuZHc_3Z32I/AAAAAAAAAJk/_gr_gr_MUa0/s1600/happy_cartoon_dog.jpg
+2025-05-13 11:04:55,811 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=60&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:04:55,834 - INFO - image #7	https://www.chagrinfallspetclinic.com/wp-content/uploads/2007/07/gsd.jpg
+2025-05-13 11:04:55,885 - ERROR - Response status code 403, file https://c.pxhere.com/photos/09/b6/felix_dog_however-1372690.jpg
+2025-05-13 11:04:55,885 - INFO - image #8	https://static.vecteezy.com/system/resources/previews/005/162/375/original/cartoon-funny-little-dog-playing-ball-free-vector.jpg
+2025-05-13 11:04:56,001 - INFO - parsing result page https://www.bing.com/images/async?q=Dog&first=80&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:04:56,035 - INFO - image #9	https://images.template.net/76476/free-hound-dog-vector-edit-online.jpg
+2025-05-13 11:04:56,166 - INFO - image #10	https://static.vecteezy.com/system/resources/previews/007/960/280/original/cute-baby-dog-cartoon-character-free-vector.jpg
+2025-05-13 11:04:56,182 - INFO - image #11	https://m.media-amazon.com/images/I/71EeRXA0I1L.jpg
+2025-05-13 11:04:56,207 - INFO - image #12	https://static.vecteezy.com/system/resources/previews/012/885/462/non_2x/cute-little-dog-running-cartoon-illustration-vector.jpg
+2025-05-13 11:04:56,335 - INFO - image #13	https://ph-test-11.slatic.net/p/e6ee538868a9d40976f314961d4ed7bb.jpg
+2025-05-13 11:04:56,399 - INFO - image #14	https://m.media-amazon.com/images/I/81GFUljnd5L._AC_SL1500_.jpg
+2025-05-13 11:04:56,613 - INFO - image #15	https://hideousslots.com/wp-content/uploads/2023/01/dog-logo.jpg
+2025-05-13 11:04:56,689 - INFO - image #16	https://img.ifunny.co/images/852891342703e11d7cc5827b59a2d4b1ce35db698eae94b48479bb8fcc16493f_1.jpg
+2025-05-13 11:04:57,038 - INFO - image #17	https://hugelolcdn.com/i/504901.jpg
+2025-05-13 11:04:57,184 - INFO - image #18	https://www.singmyname.co.uk/wp-content/uploads/2020/11/labdog-1-of-1.jpg
+2025-05-13 11:04:57,652 - INFO - image #19	https://cdn.verbub.com/images/thee-dog-was-much-happier-before-her-456498.jpg
+2025-05-13 11:04:57,735 - INFO - image #20	http://www.visualjokes.com/funny/funny pictures nicedogs.jpg
+2025-05-13 11:04:57,761 - INFO - image #21	https://i.kym-cdn.com/photos/images/original/002/610/811/376.jpg
+2025-05-13 11:04:57,826 - INFO - image #22	https://esl-galaxy.com/kierenkids/flashcards/animalcards/dog.jpg
+2025-05-13 11:04:57,902 - INFO - no more page urls for thread parser-002 to parse
+2025-05-13 11:04:57,902 - INFO - thread parser-002 exit
+2025-05-13 11:04:58,037 - INFO - no more page urls for thread parser-001 to parse
+2025-05-13 11:04:58,037 - INFO - thread parser-001 exit
+2025-05-13 11:05:01,644 - INFO - no more download task for thread downloader-005
+2025-05-13 11:05:01,644 - INFO - thread downloader-005 exit
+2025-05-13 11:05:01,695 - INFO - no more download task for thread downloader-006
+2025-05-13 11:05:01,695 - INFO - thread downloader-006 exit
+2025-05-13 11:05:02,061 - INFO - no more download task for thread downloader-007
+2025-05-13 11:05:02,061 - INFO - thread downloader-007 exit
+2025-05-13 11:05:02,199 - INFO - no more download task for thread downloader-002
+2025-05-13 11:05:02,199 - INFO - thread downloader-002 exit
+2025-05-13 11:05:02,665 - INFO - no more download task for thread downloader-008
+2025-05-13 11:05:02,665 - INFO - thread downloader-008 exit
+2025-05-13 11:05:02,741 - INFO - no more download task for thread downloader-001
+2025-05-13 11:05:02,741 - INFO - thread downloader-001 exit
+2025-05-13 11:05:02,771 - INFO - no more download task for thread downloader-003
+2025-05-13 11:05:02,771 - INFO - thread downloader-003 exit
+2025-05-13 11:05:02,833 - INFO - no more download task for thread downloader-004
+2025-05-13 11:05:02,833 - INFO - thread downloader-004 exit
+2025-05-13 11:05:03,305 - INFO - Crawling task done!
+2025-05-13 11:05:03,305 - INFO - Logged 0 unique URLs (0 duplicates)
+2025-05-13 11:33:07,572 - INFO - Loaded 601 OpenImages classes
+2025-05-13 11:34:14,325 - INFO - Found 0 suitable images for class /m/01mzpv
+2025-05-13 11:34:14,342 - WARNING - OpenImages got only 0 images, falling back to Bing
+2025-05-13 11:34:14,343 - INFO - start crawling...
+2025-05-13 11:34:14,343 - INFO - starting 2 feeder threads...
+2025-05-13 11:34:14,344 - INFO - thread feeder-001 exit
+2025-05-13 11:34:14,344 - INFO - thread feeder-002 exit
+2025-05-13 11:34:14,344 - INFO - starting 2 parser threads...
+2025-05-13 11:34:14,345 - INFO - starting 8 downloader threads...
+2025-05-13 11:34:14,656 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=20&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:34:14,716 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=0&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:34:14,768 - INFO - image #1	https://m.media-amazon.com/images/I/81Y5EictcLL.jpg
+2025-05-13 11:34:14,786 - INFO - image #2	https://wallpapers.com/images/hd/chair-pictures-nbnkiqm542zblig3.jpg
+2025-05-13 11:34:14,799 - INFO - image #3	https://img.freepik.com/premium-vector/chair-cartoon_119631-407.jpg
+2025-05-13 11:34:14,851 - INFO - image #4	https://m.media-amazon.com/images/I/810rkuB2QkL.jpg
+2025-05-13 11:34:14,900 - INFO - image #5	https://cb2.scene7.com/is/image/CB2/DarioGreenBoucleChairSHF22/$web_pdp_main_carousel_md$/220426143009/dario-green-boucle-accent-chair.jpg
+2025-05-13 11:34:14,930 - INFO - image #6	https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2023/07/Secretlab-Jhin-Edition-Gaming-Chair-1.jpg
+2025-05-13 11:34:14,934 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=40&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:34:14,935 - INFO - image #7	https://static.vecteezy.com/system/resources/previews/004/292/835/original/cartoon-chair-illustration-free-vector.jpg
+2025-05-13 11:34:14,972 - INFO - image #8	https://m.media-amazon.com/images/I/81Na0-9F2vL._AC_SL1500_.jpg
+2025-05-13 11:34:14,987 - INFO - image #9	https://cdn.shopify.com/s/files/1/0525/0606/7131/products/125A8580.jpg
+2025-05-13 11:34:15,033 - INFO - image #10	https://images.secretlab.co/theme/common/gaming-chair-secretlab-splash-bg.jpg
+2025-05-13 11:34:15,033 - ERROR - Response status code 403, file https://preview.redd.it/love-weworks-interior-design-but-i-cant-stand-how-the-chair-v0-l9j40tikk9ja1.jpg
+2025-05-13 11:34:15,084 - INFO - image #11	https://m.media-amazon.com/images/I/812NGsUDw-L.jpg
+2025-05-13 11:34:15,106 - INFO - image #12	https://m.media-amazon.com/images/I/71vU9LYtIeL.jpg
+2025-05-13 11:34:15,139 - INFO - image #13	https://i0.wp.com/xboxera.com/wp-content/uploads/2022/11/FfXn9YdUYAAG7Lh.jpg
+2025-05-13 11:34:15,184 - INFO - image #14	https://m.media-amazon.com/images/I/91fRxm-LEGS.jpg
+2025-05-13 11:34:15,219 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=60&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:34:15,238 - INFO - image #15	https://m.media-amazon.com/images/I/81e+lj6-iFL.jpg
+2025-05-13 11:34:15,313 - INFO - image #16	https://img.vntg.com/large/16647867369222/barrel-chair-by-frank-lloyd-wright-for-cassina-1980s.jpg
+2025-05-13 11:34:15,325 - INFO - image #17	https://i.pinimg.com/originals/a4/f9/3f/a4f93ff6818f3247a7ade322c2d29084.jpg
+2025-05-13 11:34:15,351 - INFO - image #18	https://m.media-amazon.com/images/I/71dR6HGmuwL._AC_SL1500_.jpg
+2025-05-13 11:34:15,385 - INFO - image #19	https://images.secretlab.co/theme/common/gaming-chair-secretlab-work-set-up.jpg
+2025-05-13 11:34:15,452 - INFO - image #20	https://cb2.scene7.com/is/image/CB2/FitzCreamBclSwivelChrSHS23/$web_pdp_main_carousel_lg$/221230150424/fitz-channeled-white-boucle-swivel-chair.jpg
+2025-05-13 11:34:15,505 - INFO - image #21	https://static.turbosquid.com/Preview/2014/07/10__06_04_57/7.png0c99d10f-18a4-4b79-b5e7-b0f816801bfcZoom.jpg
+2025-05-13 11:34:15,511 - INFO - image #22	https://m.media-amazon.com/images/I/81E3lCZaVzL.jpg
+2025-05-13 11:34:15,634 - INFO - image #23	https://cb.scene7.com/is/image/Crate/ParticuliereChairSOSSF22/$web_pdp_main_carousel_high$/220307091403/particuliere-shearling-accent-chair-by-athena-calderone.jpg
+2025-05-13 11:34:15,718 - INFO - image #24	https://www.yankodesign.com/images/design_news/2022/08/auto-draft/sharing_joy_chair_4.jpg
+2025-05-13 11:34:15,740 - INFO - parsing result page https://www.bing.com/images/async?q=Chair&first=80&qft=+filterui:imagesize-large+filterui:color2-color+filterui:photo-photo+filterui:aspect-square
+2025-05-13 11:34:15,785 - INFO - image #25	https://www.alfordson.com.au/assets/full/DL_A-OCH-BT-FT-BK.jpg
+2025-05-13 11:34:15,813 - INFO - image #26	https://tryingdrawing.com/wp-content/uploads/How-to-draw-chair.jpg
+2025-05-13 11:34:15,852 - ERROR - Response status code 403, file https://www.publicdomainpictures.net/pictures/70000/velka/green-arm-chair.jpg
+2025-05-13 11:34:15,913 - INFO - image #27	https://cdn.shopify.com/s/files/1/0571/5545/3094/products/WechatIMG225.jpg
+2025-05-13 11:34:15,939 - INFO - image #28	https://cdn3.vectorstock.com/i/1000x1000/87/02/trace-and-color-for-kids-chair-vector-41728702.jpg
+2025-05-13 11:34:15,968 - INFO - image #29	https://i.pinimg.com/originals/a7/6e/58/a76e58fb95bf68ebf50893c29642b7cf.jpg
+2025-05-13 11:34:15,991 - INFO - image #30	https://ae01.alicdn.com/kf/S8a022ed063704248a38105e86c2eea79R/Big-Anime-Suzume-Chair-Suzuki-Daijin-Cat-Stuffed-Cartoon-Suzume-No-Tojimari-Chair-Cosplay-Props-Birthday.jpg
+2025-05-13 11:34:16,536 - INFO - image #31	https://www.markparrish.co.uk/wp-content/uploads/2022/12/rupert-oliver-12.jpg
+2025-05-13 11:34:16,614 - INFO - image #32	https://www.meme-arsenal.com/memes/60f8d00a60f125e3d26135fc518d8fd8.jpg
+2025-05-13 11:34:16,703 - INFO - image #33	https://i.pinimg.com/originals/f9/95/21/f995210ab71685b3a7584aaa5f1e3f8c.jpg
+2025-05-13 11:34:16,720 - INFO - image #34	https://i.pinimg.com/736x/25/4c/4f/254c4fe17adcf44213bf9dd10013f37c.jpg
+2025-05-13 11:34:16,722 - INFO - image #35	https://d31eqxppr3nlos.cloudfront.net/wp-content/uploads/2014/07/Folding-Adirondack-Chair.jpg
+2025-05-13 11:34:16,770 - INFO - image #36	https://emag.archiexpo.com/wp-content/uploads/sites/7/oto-chair.jpg
+2025-05-13 11:34:16,860 - INFO - image #37	https://images.furnituredealer.net/img/products/hooker_furniture/color/conner--506075203_cc503-sw-039-b1.jpg
+2025-05-13 11:34:17,206 - INFO - image #38	https://i.kym-cdn.com/photos/images/original/002/443/307/7a0.jpg
+2025-05-13 11:34:17,322 - INFO - image #39	https://www.gilanimobility.ae/wp-content/uploads/2020/01/Foldable-Over-Toilet-Aid-Commode-Chair-with-Toilet-Seat..jpg
+2025-05-13 11:34:17,658 - INFO - no more page urls for thread parser-001 to parse
+2025-05-13 11:34:17,658 - INFO - thread parser-001 exit
+2025-05-13 11:34:17,660 - INFO - image #40	https://s3.amazonaws.com/product-images.healiohealth.com/19454/snuggleback-pink.jpg
+2025-05-13 11:34:17,749 - INFO - no more page urls for thread parser-002 to parse
+2025-05-13 11:34:17,749 - INFO - thread parser-002 exit
+2025-05-13 11:34:21,711 - INFO - no more download task for thread downloader-007
+2025-05-13 11:34:21,711 - INFO - thread downloader-007 exit
+2025-05-13 11:34:21,727 - INFO - no more download task for thread downloader-004
+2025-05-13 11:34:21,727 - INFO - no more download task for thread downloader-006
+2025-05-13 11:34:21,727 - INFO - thread downloader-004 exit
+2025-05-13 11:34:21,727 - INFO - thread downloader-006 exit
+2025-05-13 11:34:21,779 - INFO - no more download task for thread downloader-005
+2025-05-13 11:34:21,779 - INFO - thread downloader-005 exit
+2025-05-13 11:34:21,862 - INFO - no more download task for thread downloader-008
+2025-05-13 11:34:21,862 - INFO - thread downloader-008 exit
+2025-05-13 11:34:22,214 - INFO - no more download task for thread downloader-001
+2025-05-13 11:34:22,214 - INFO - thread downloader-001 exit
+2025-05-13 11:34:22,337 - INFO - no more download task for thread downloader-003
+2025-05-13 11:34:22,337 - INFO - thread downloader-003 exit
+2025-05-13 11:34:22,663 - INFO - no more download task for thread downloader-002
+2025-05-13 11:34:22,663 - INFO - thread downloader-002 exit
+2025-05-13 11:34:23,352 - INFO - Crawling task done!
+2025-05-13 11:34:23,352 - INFO - Logged 0 unique URLs (0 duplicates)
